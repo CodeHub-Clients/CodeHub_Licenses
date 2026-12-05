@@ -1,7 +1,7 @@
 {
-  "total_ips": 95,
+  "total_ips": 96,
   "total_users": 96,
-  "updated_at": "2026-12-05T17:41:16.263Z",
+  "updated_at": "2026-12-05T17:46:15.894Z",
   "servers": [
     {
       "ip": "123",
@@ -104,6 +104,17 @@
     },
     {
       "ip": "2.56.165.167",
+      "users_count": 1,
+      "owners": [
+        "iturki"
+      ],
+      "server_names": [
+        "الرين"
+      ],
+      "total_resources": 35
+    },
+    {
+      "ip": "31.56.120.155",
       "users_count": 1,
       "owners": [
         "iturki"
