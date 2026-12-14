@@ -1,7 +1,7 @@
 {
   "total_ips": 96,
   "total_users": 96,
-  "updated_at": "2026-12-14T19:26:19.527Z",
+  "updated_at": "2026-12-14T19:31:25.601Z",
   "servers": [
     {
       "ip": "123",
@@ -901,13 +901,13 @@
       "total_resources": 2
     },
     {
-      "ip": "194.56.226.71",
+      "ip": "45.88.9.82",
       "users_count": 1,
       "owners": [
         "ibrahim91111"
       ],
       "server_names": [
-        "مقاطعة الـ70"
+        "مقاطعة الـخرج"
       ],
       "total_resources": 4
     },
