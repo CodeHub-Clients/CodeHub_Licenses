@@ -1,0 +1,32 @@
+{
+  "ip": "31.6.50.247",
+  "owner_discord_id": "1302948066164211824",
+  "owner_name": "34jl",
+  "server_name": "مقاطعة العامرية",
+  "owners": [
+    {
+      "discord_id": "1302948066164211824",
+      "username": "34jl",
+      "server_name": "مقاطعة العامرية"
+    }
+  ],
+  "resources": [
+    {
+      "product_id": 22,
+      "name": "YB_OwnedMechanic | تملك الورش",
+      "type": "system",
+      "version": "1.0.0",
+      "enforce_version": false,
+      "expires_at": null
+    },
+    {
+      "product_id": 52,
+      "name": "حالة السيرفر المتطورة",
+      "type": "ui",
+      "version": "1.0.0",
+      "enforce_version": false,
+      "expires_at": null
+    }
+  ],
+  "updated_at": "2026-12-17T11:31:50.410Z"
+}
