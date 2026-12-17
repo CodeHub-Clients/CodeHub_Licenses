@@ -1,7 +1,7 @@
 {
-  "total_ips": 96,
-  "total_users": 96,
-  "updated_at": "2026-12-17T11:31:28.402Z",
+  "total_ips": 98,
+  "total_users": 97,
+  "updated_at": "2026-12-17T11:36:33.396Z",
   "servers": [
     {
       "ip": "123",
@@ -1053,6 +1053,28 @@
         "مقاطعة الحفرة"
       ],
       "total_resources": 0
+    },
+    {
+      "ip": "31.6.50.247",
+      "users_count": 1,
+      "owners": [
+        "34jl"
+      ],
+      "server_names": [
+        "مقاطعة العامرية"
+      ],
+      "total_resources": 2
+    },
+    {
+      "ip": "31.57.97.52",
+      "users_count": 1,
+      "owners": [
+        "34jl"
+      ],
+      "server_names": [
+        "مقاطعة العامرية"
+      ],
+      "total_resources": 2
     },
     {
       "ip": "45.137.98.172",
