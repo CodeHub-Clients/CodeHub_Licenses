@@ -1,7 +1,7 @@
 {
-  "total_ips": 98,
+  "total_ips": 99,
   "total_users": 97,
-  "updated_at": "2026-12-23T21:40:55.053Z",
+  "updated_at": "2026-12-23T21:45:57.453Z",
   "servers": [
     {
       "ip": "123",
@@ -1012,6 +1012,17 @@
     },
     {
       "ip": "212.107.14.15",
+      "users_count": 1,
+      "owners": [
+        "p1.z"
+      ],
+      "server_names": [
+        "مقاطعة سورف"
+      ],
+      "total_resources": 0
+    },
+    {
+      "ip": "40.77.178.43",
       "users_count": 1,
       "owners": [
         "p1.z"
