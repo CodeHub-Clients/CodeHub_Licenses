@@ -1,23 +1,18 @@
 {
-  "id": 58,
-  "name": "Advanced Inventory System",
-  "slug": "نظام-الحقيبة-المطورة",
+  "id": 59,
+  "name": "نظام الفايتات",
+  "slug": "نظام-الفايتات",
   "type": "system",
-  "price": "50.00",
+  "price": 400,
   "discount_type": "none",
   "discount_value": null,
   "final_assets": {
-    "images": [
-      "https://i.imgur.com/UOhG7Jz.jpeg",
-      "https://i.imgur.com/m2C8RiZ.png",
-      "https://i.imgur.com/lESHV0l.png",
-      "https://i.imgur.com/dSBMqkD.png"
-    ],
-    "video_url": "https://youtu.be/bmg9NC-tLN0",
+    "images": [],
+    "video_url": null,
     "download_links": []
   },
   "stock": -1,
   "is_active": true,
   "version": "1.0.0",
-  "updated_at": "2026-10-27T12:31:38.763Z"
+  "updated_at": "2026-12-24T15:01:12.662Z"
 }
