@@ -1,7 +1,7 @@
 {
   "total_ips": 99,
   "total_users": 97,
-  "updated_at": "2026-12-24T15:31:01.247Z",
+  "updated_at": "2026-12-24T15:35:57.480Z",
   "servers": [
     {
       "ip": "123",
@@ -67,7 +67,7 @@
       "server_names": [
         "مدينة القمة"
       ],
-      "total_resources": 29
+      "total_resources": 30
     },
     {
       "ip": "45.144.225.58",
