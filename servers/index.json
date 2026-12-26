@@ -1,7 +1,7 @@
 {
   "total_ips": 99,
   "total_users": 97,
-  "updated_at": "2026-12-26T18:40:25.898Z",
+  "updated_at": "2026-12-26T18:45:27.602Z",
   "servers": [
     {
       "ip": "123",
@@ -327,13 +327,13 @@
       "total_resources": 22
     },
     {
-      "ip": "185.227.69.64",
+      "ip": "2.57.19.167",
       "users_count": 1,
       "owners": [
         "itskok0"
       ],
       "server_names": [
-        "مود الشرطة L-1"
+        "مود الشرطة A1"
       ],
       "total_resources": 2
     },
