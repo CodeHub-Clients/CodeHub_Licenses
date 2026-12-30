@@ -1,7 +1,7 @@
 {
-  "total_ips": 99,
-  "total_users": 97,
-  "updated_at": "2026-12-30T00:15:51.693Z",
+  "total_ips": 100,
+  "total_users": 98,
+  "updated_at": "2026-12-30T00:20:46.416Z",
   "servers": [
     {
       "ip": "123",
@@ -1099,6 +1099,17 @@
         "مود شرطة A2"
       ],
       "total_resources": 2
+    },
+    {
+      "ip": "212.107.14.230",
+      "users_count": 1,
+      "owners": [
+        "r9miii"
+      ],
+      "server_names": [
+        "مقاطعة السيف"
+      ],
+      "total_resources": 0
     }
   ]
 }
